@@ -46,7 +46,7 @@ const AppRoutes = () => {
 
 const App = () => {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename="/Civiclens-main">
       <AuthProvider>
         <AppRoutes />
       </AuthProvider>
